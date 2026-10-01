@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 21:04:12",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "####..#.#",
+    ".........",
+    "#...#....",
+    "#....#...",
+    ".........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "####RB#B#",
+    "AFFINITET",
+    "#JUS#LOVA",
+    "#OKSE#GAL",
+    "INTEGRERE",
+    "#GANGART#"
+  ],
+  "answers": {
+    "across": {
+      "1": "RB",
+      "2": "AFFINITET",
+      "3": "JUS",
+      "4": "LOVA",
+      "5": "OKSE",
+      "6": "GAL",
+      "7": "INTEGRERE",
+      "8": "GANGART"
+    },
+    "down": {
+      "1": "FJONG",
+      "2": "FUKTA",
+      "3": "ISSEN",
+      "4": "RN",
+      "5": "EGG",
+      "6": "BIL",
+      "7": "RA",
+      "8": "TOGER",
+      "9": "BEVART",
+      "10": "TALE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Rubidium",
+      "2": "åndsfellesskap",
+      "3": "rettsvitenskap",
+      "4": "utlovte",
+      "5": "kvige",
+      "6": "psykopatisk",
+      "7": "assimilere",
+      "8": "karriere"
+    },
+    "down": {
+      "1": "stilfull",
+      "2": "bløtte",
+      "3": "kjaken",
+      "4": "Radon",
+      "5": "frise",
+      "6": "drosje",
+      "7": "Radium",
+      "8": "paraderer",
+      "9": "konservert",
+      "10": "forelesning"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "model+db",
+      "5": "triple-verified",
+      "6": "cross-verified",
+      "7": "cross-verified",
+      "8": "model+db"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "synonymordboka",
+      "3": "triple-verified",
+      "4": "manual",
+      "5": "synonymet",
+      "6": "synonymet",
+      "7": "manual",
+      "8": "synonymordboka",
+      "9": "triple-verified",
+      "10": "triple-verified"
+    }
+  }
+}
