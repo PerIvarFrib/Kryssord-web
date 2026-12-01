@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 21:56:23",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "#####.##.",
+    "#........",
+    "#........",
+    "...#.....",
+    "#........",
+    "....#...."
+  ],
+  "solved_layout": [
+    "#####R##G",
+    "#FUNDERER",
+    "#ATLASENE",
+    "GRU#LENGT",
+    "#AKSEPTEN",
+    "FOTO#TARE"
+  ],
+  "answers": {
+    "across": {
+      "1": "FUNDERER",
+      "2": "ATLASENE",
+      "3": "GRU",
+      "4": "LENGT",
+      "5": "AKSEPTEN",
+      "6": "FOTO",
+      "7": "TARE"
+    },
+    "down": {
+      "1": "FARAO",
+      "2": "UTUKT",
+      "3": "NL",
+      "4": "SO",
+      "5": "DALE",
+      "6": "RESEPT",
+      "7": "RENTA",
+      "8": "ENGER",
+      "9": "GRETNE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "grubler",
+      "2": "bokverkene",
+      "3": "forferdelse",
+      "4": "hjemlengsel",
+      "5": "godkjennelsen",
+      "6": "bildemotiv",
+      "7": "sjøplante"
+    },
+    "down": {
+      "1": "monark",
+      "2": "usedelighet",
+      "3": "Nederland",
+      "4": "Solfège-tone",
+      "5": "minke",
+      "6": "formel",
+      "7": "uttellinga",
+      "8": "grønnsvær",
+      "9": "vrangvillige"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "triple-verified",
+      "2": "model+db",
+      "3": "triple-verified",
+      "4": "triple-verified",
+      "5": "triple-verified",
+      "6": "model+db",
+      "7": "model+db"
+    },
+    "down": {
+      "1": "synonymet",
+      "2": "triple-verified",
+      "3": "manual",
+      "4": "manual",
+      "5": "cross-verified",
+      "6": "cross-verified",
+      "7": "triple-verified",
+      "8": "cross-verified",
+      "9": "model+db"
+    }
+  }
+}

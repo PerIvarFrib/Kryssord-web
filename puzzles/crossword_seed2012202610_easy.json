@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 00:09:18",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "######.##",
+    ".........",
+    "......#..",
+    "#........",
+    "#........",
+    "....#...."
+  ],
+  "solved_layout": [
+    "######P##",
+    "REPUBLIKK",
+    "BLAFRE#LU",
+    "#STRIDBAR",
+    "#KEISERNE",
+    "VARE#SOGN"
+  ],
+  "answers": {
+    "across": {
+      "1": "REPUBLIKK",
+      "2": "BLAFRE",
+      "3": "LU",
+      "4": "STRIDBAR",
+      "5": "KEISERNE",
+      "6": "VARE",
+      "7": "SOGN"
+    },
+    "down": {
+      "1": "RB",
+      "2": "ELSKA",
+      "3": "PATER",
+      "4": "UFRIE",
+      "5": "BRIS",
+      "6": "LEDES",
+      "7": "PI",
+      "8": "BRO",
+      "9": "KLANG",
+      "10": "KUREN"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "nigeria",
+      "2": "flagre",
+      "3": "Lutetium",
+      "4": "fiendtlig",
+      "5": "monarkene",
+      "6": "medlemskap",
+      "7": "nordal"
+    },
+    "down": {
+      "1": "Rubidium",
+      "2": "beundret",
+      "3": "prelat",
+      "4": "uselvstendige",
+      "5": "vestavind",
+      "6": "sjefes",
+      "7": "3,14",
+      "8": "kontaktflate",
+      "9": "klokkelyd",
+      "10": "sykebehandlinga"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "model+db",
+      "2": "triple-verified",
+      "3": "manual",
+      "4": "triple-verified",
+      "5": "triple-verified",
+      "6": "cross-verified",
+      "7": "model+db"
+    },
+    "down": {
+      "1": "manual",
+      "2": "model+db",
+      "3": "model+db",
+      "4": "model+db",
+      "5": "triple-verified",
+      "6": "model+db",
+      "7": "manual",
+      "8": "cross-verified",
+      "9": "model+db",
+      "10": "model+db"
+    }
+  }
+}

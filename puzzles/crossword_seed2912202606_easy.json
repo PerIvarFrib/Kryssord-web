@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 01:17:45",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "####..##.",
+    "#........",
+    "....#....",
+    "#....#...",
+    "#........",
+    "#........"
+  ],
+  "solved_layout": [
+    "####PB##H",
+    "#MISTOLKE",
+    "MASK#TELT",
+    "#GLAS#DIS",
+    "#RADONENE",
+    "#EGALITET"
+  ],
+  "answers": {
+    "across": {
+      "1": "PB",
+      "2": "MISTOLKE",
+      "3": "MASK",
+      "4": "TELT",
+      "5": "GLAS",
+      "6": "DIS",
+      "7": "RADONENE",
+      "8": "EGALITET"
+    },
+    "down": {
+      "1": "MAGRE",
+      "2": "ISLAG",
+      "3": "SKADA",
+      "4": "PT",
+      "5": "SOL",
+      "6": "BOT",
+      "7": "NI",
+      "8": "LEDET",
+      "9": "KLINE",
+      "10": "HETSET"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Bly",
+      "2": "misoppfatte",
+      "3": "løyping",
+      "4": "bosatt",
+      "5": "flaskemateriale",
+      "6": "flimmer",
+      "7": "edelgassene",
+      "8": "jevnhet"
+    },
+    "down": {
+      "1": "sparsom",
+      "2": "isskorpe",
+      "3": "hodeskadet",
+      "4": "Portugal",
+      "5": "ildkule",
+      "6": "straffedom",
+      "7": "Nikkel",
+      "8": "forestått",
+      "9": "klenge",
+      "10": "sjikanert"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "synonymordboka",
+      "4": "synonymordboka",
+      "5": "model+db",
+      "6": "synonymet",
+      "7": "model+db",
+      "8": "model+db"
+    },
+    "down": {
+      "1": "synonymordboka",
+      "2": "model+db",
+      "3": "model+db",
+      "4": "manual",
+      "5": "cross-verified",
+      "6": "triple-verified",
+      "7": "manual",
+      "8": "cross-verified",
+      "9": "model+db",
+      "10": "model+db"
+    }
+  }
+}

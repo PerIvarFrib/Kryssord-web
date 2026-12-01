@@ -1,4 +1,5 @@
 import CrosswordCell from "./CrosswordCell";
+import Rudolf from "./Rudolf";
 import { useEffect, useRef, useState } from "react";
 import type {
   ClueCellData,
@@ -105,6 +106,26 @@ export function CrosswordGrid({
   const hasTopOverflow = topOverflowByCol.size > 0;
   const rowCount = layout.length;
 
+  // Rudolf sits on the first two adjacent columns whose top edge is at the same height:
+  // either both without a top-overflow clue cell ("low", the grid's first row) or both with one.
+  let rudolfCol = 0;
+  for (let c = 0; c < columnCount - 1; c++) {
+    if (topOverflowByCol.has(c) === topOverflowByCol.has(c + 1)) {
+      rudolfCol = c;
+      break;
+    }
+  }
+  const rudolfOnLow = hasTopOverflow && !topOverflowByCol.has(rudolfCol);
+  // Rudolf is 2 cells wide and ~1.17 cells tall; reserve only the space the overflow row doesn't already cover.
+  const rudolfHeight = 1.17;
+  const rudolfStyle: React.CSSProperties = {
+    left: `calc(var(--cell-size) * ${rudolfCol + (hasLeftOverflow ? 1 : 0)})`,
+    bottom: rudolfOnLow ? "calc(100% - var(--cell-size))" : "100%",
+  };
+  const contentStyle: React.CSSProperties = {
+    marginTop: `calc(var(--cell-size) * ${rudolfOnLow ? rudolfHeight - 1 : rudolfHeight})`,
+  };
+
   // Build a map of cell coordinates to clue numbers
   const cellNumbers: Map<string, number[]> = new Map();
   Object.values(wordPositions).forEach((pos) => {
@@ -121,7 +142,8 @@ export function CrosswordGrid({
       style={{ "--cell-size": `${cellSize}px` } as React.CSSProperties}
     >
       {/* Overflow row — appears above the main grid for down-words that start at row 0 */}
-      <div className="crossword-grid-content">
+      <div className="crossword-grid-content" style={contentStyle}>
+      <Rudolf style={rudolfStyle} />
       {hasTopOverflow && (
         <div
           className="crossword-overflow-row"

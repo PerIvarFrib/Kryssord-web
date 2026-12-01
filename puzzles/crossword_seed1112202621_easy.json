@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:49:11",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "#.##.#.##",
+    "#........",
+    "#........",
+    "....#....",
+    "#........",
+    "#..#....."
+  ],
+  "solved_layout": [
+    "#L##V#G##",
+    "#ANBEFALE",
+    "#VURDERER",
+    "HALE#RAGG",
+    "#ELIMINER",
+    "#NE#DETTE"
+  ],
+  "answers": {
+    "across": {
+      "1": "ANBEFALE",
+      "2": "VURDERER",
+      "3": "HALE",
+      "4": "RAGG",
+      "5": "ELIMINER",
+      "6": "NE",
+      "7": "DETTE"
+    },
+    "down": {
+      "1": "LAVAEN",
+      "2": "NULLE",
+      "3": "BREI",
+      "4": "VED",
+      "5": "MD",
+      "6": "FERIE",
+      "7": "GARANT",
+      "8": "LEGET",
+      "9": "ERGRE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "foreskrive",
+      "2": "evaluerer",
+      "3": "karavane",
+      "4": "hårmanke",
+      "5": "avskaff",
+      "6": "Neon",
+      "7": "deise"
+    },
+    "down": {
+      "1": "vulkanmassen",
+      "2": "omstøte",
+      "3": "voluminøs",
+      "4": "inntil",
+      "5": "1500",
+      "6": "sommertur",
+      "7": "kausjonist",
+      "8": "helbreda",
+      "9": "forarge"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "triple-verified",
+      "2": "triple-verified",
+      "3": "cross-verified",
+      "4": "model+db",
+      "5": "triple-verified",
+      "6": "manual",
+      "7": "cross-verified"
+    },
+    "down": {
+      "1": "model+db",
+      "2": "synonymordboka",
+      "3": "model+db",
+      "4": "cross-verified",
+      "5": "manual",
+      "6": "model+db",
+      "7": "cross-verified",
+      "8": "cross-verified",
+      "9": "triple-verified"
+    }
+  }
+}

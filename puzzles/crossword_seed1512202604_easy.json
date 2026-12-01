@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 23:22:33",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "####..###",
+    "#........",
+    "#....#...",
+    "#...#....",
+    ".........",
+    "#........"
+  ],
+  "solved_layout": [
+    "####OL###",
+    "#AVGRENSA",
+    "#NORM#OVN",
+    "#SLU#VRAK",
+    "FLUEFISKE",
+    "#OMTANKEN"
+  ],
+  "answers": {
+    "across": {
+      "1": "OL",
+      "2": "AVGRENSA",
+      "3": "NORM",
+      "4": "OVN",
+      "5": "SLU",
+      "6": "VRAK",
+      "7": "FLUEFISKE",
+      "8": "OMTANKEN"
+    },
+    "down": {
+      "1": "ANSLO",
+      "2": "VOLUM",
+      "3": "GRUET",
+      "4": "ORM",
+      "5": "FA",
+      "6": "LE",
+      "7": "VIN",
+      "8": "NORSK",
+      "9": "SVAKE",
+      "10": "ANKEN"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Olympiske leker",
+      "2": "fraksjonert",
+      "3": "statutt",
+      "4": "oppvarmingskilde",
+      "5": "kløktig",
+      "6": "etterlatenskap",
+      "7": "friluftsaktivitet",
+      "8": "visdommen"
+    },
+    "down": {
+      "1": "stipulerte",
+      "2": "domensjon",
+      "3": "fryktet",
+      "4": "snok",
+      "5": "Solfège-tone",
+      "6": "skratte",
+      "7": "druesprit",
+      "8": "innenriks",
+      "9": "karakterløse",
+      "10": "kjæremålet"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "model+db",
+      "5": "synonymordboka",
+      "6": "cross-verified",
+      "7": "model+db",
+      "8": "triple-verified"
+    },
+    "down": {
+      "1": "model+db",
+      "2": "cross-verified",
+      "3": "model+db",
+      "4": "cross-verified",
+      "5": "manual",
+      "6": "cross-verified",
+      "7": "cross-verified",
+      "8": "synonymordboka",
+      "9": "model+db",
+      "10": "cross-verified"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 23:46:01",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "###.#.##.",
+    "#........",
+    "#....#...",
+    "...#.....",
+    ".........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "###M#O##V",
+    "#SJEIKENE",
+    "#PULS#NAV",
+    "DOV#BEDRE",
+    "KREDITERT",
+    "#ETATENE#"
+  ],
+  "answers": {
+    "across": {
+      "1": "SJEIKENE",
+      "2": "PULS",
+      "3": "NAV",
+      "4": "DOV",
+      "5": "BEDRE",
+      "6": "KREDITERT",
+      "7": "ETATENE"
+    },
+    "down": {
+      "1": "DK",
+      "2": "SPORE",
+      "3": "JUVET",
+      "4": "MEL",
+      "5": "DA",
+      "6": "ISBIT",
+      "7": "OK",
+      "8": "ETE",
+      "9": "ENDEN",
+      "10": "NARRE",
+      "11": "VEVET"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "statsoverhodene",
+      "2": "vibrasjon",
+      "3": "brennpunkt",
+      "4": "pianissimo",
+      "5": "finer",
+      "6": "godskrevet",
+      "7": "sekretariata"
+    },
+    "down": {
+      "1": "Danmark",
+      "2": "begeistre",
+      "3": "canyonen",
+      "4": "levermjøl",
+      "5": "dog",
+      "6": "isstykke",
+      "7": "jaord",
+      "8": "jafse",
+      "9": "stansen",
+      "10": "forlede",
+      "11": "internettet"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "model+db",
+      "2": "synonymordboka",
+      "3": "cross-verified",
+      "4": "synonymordboka",
+      "5": "synonymordboka",
+      "6": "triple-verified",
+      "7": "cross-verified"
+    },
+    "down": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "triple-verified",
+      "4": "model+db",
+      "5": "cross-verified",
+      "6": "model+db",
+      "7": "synonymordboka",
+      "8": "triple-verified",
+      "9": "cross-verified",
+      "10": "triple-verified",
+      "11": "cross-verified"
+    }
+  }
+}

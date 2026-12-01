@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 21:37:51",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "###..#.##",
+    "#........",
+    "...#.....",
+    "#...#....",
+    "#........",
+    "........#"
+  ],
+  "solved_layout": [
+    "###CO#J##",
+    "#PERPLEKS",
+    "SAK#PUSLE",
+    "#ROP#SPIT",
+    "#TRUCKENE",
+    "LYNSNART#"
+  ],
+  "answers": {
+    "across": {
+      "1": "CO",
+      "2": "PERPLEKS",
+      "3": "SAK",
+      "4": "PUSLE",
+      "5": "ROP",
+      "6": "SPIT",
+      "7": "TRUCKENE",
+      "8": "LYNSNART"
+    },
+    "down": {
+      "1": "PARTY",
+      "2": "EKORN",
+      "3": "CR",
+      "4": "PUS",
+      "5": "OPP",
+      "6": "CN",
+      "7": "LUSKA",
+      "8": "JESPER",
+      "9": "KLINT",
+      "10": "SETE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Kobolt",
+      "2": "forfjamset",
+      "3": "rettstvist",
+      "4": "rakle",
+      "5": "illskrik",
+      "6": "sarkasme",
+      "7": "lastebilene",
+      "8": "lynraskt"
+    },
+    "down": {
+      "1": "avskjedsfest",
+      "2": "murmeldyr",
+      "3": "Krom",
+      "4": "kattunge",
+      "5": "primet",
+      "6": "Kina",
+      "7": "luntet",
+      "8": "en jansson",
+      "9": "klebt",
+      "10": "ørelappstol"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "synonymet",
+      "4": "synonymordboka",
+      "5": "triple-verified",
+      "6": "synonymordboka",
+      "7": "triple-verified",
+      "8": "model+db"
+    },
+    "down": {
+      "1": "model+db",
+      "2": "model+db",
+      "3": "manual",
+      "4": "cross-verified",
+      "5": "synonymordboka",
+      "6": "manual",
+      "7": "model+db",
+      "8": "model+db",
+      "9": "model+db",
+      "10": "cross-verified"
+    }
+  }
+}

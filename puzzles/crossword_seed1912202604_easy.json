@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 23:57:15",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.###..#",
+    ".........",
+    ".........",
+    "#.....#..",
+    "#........",
+    "#...#...#"
+  ],
+  "solved_layout": [
+    "##I###ES#",
+    "LANSERING",
+    "AVTAKEREN",
+    "#TALTE#VI",
+    "#AKTELSER",
+    "#STO#LAR#"
+  ],
+  "answers": {
+    "across": {
+      "1": "ES",
+      "2": "LANSERING",
+      "3": "AVTAKEREN",
+      "4": "TALTE",
+      "5": "VI",
+      "6": "AKTELSER",
+      "7": "STO",
+      "8": "LAR"
+    },
+    "down": {
+      "1": "LA",
+      "2": "AVTAS",
+      "3": "INTAKT",
+      "4": "SALTO",
+      "5": "EKTE",
+      "6": "REELL",
+      "7": "EIR",
+      "8": "SA",
+      "9": "SNEVER",
+      "10": "GNIR"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Spania",
+      "2": "offentliggjørelse",
+      "3": "kjøperen",
+      "4": "babla",
+      "5": "6",
+      "6": "beundringer",
+      "7": "skara",
+      "8": "etterlater"
+    },
+    "down": {
+      "1": "Solfège-tone",
+      "2": "minkes",
+      "3": "ubrutt",
+      "4": "kolbøtte",
+      "5": "legitim",
+      "6": "ugjendrivelig",
+      "7": "prov",
+      "8": "talte",
+      "9": "anstrøk",
+      "10": "frotterer"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "cross-verified",
+      "5": "manual",
+      "6": "triple-verified",
+      "7": "synonymordboka",
+      "8": "synonymordboka"
+    },
+    "down": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "triple-verified",
+      "4": "model+db",
+      "5": "cross-verified",
+      "6": "triple-verified",
+      "7": "synonymordboka",
+      "8": "cross-verified",
+      "9": "synonymordboka",
+      "10": "model+db"
+    }
+  }
+}

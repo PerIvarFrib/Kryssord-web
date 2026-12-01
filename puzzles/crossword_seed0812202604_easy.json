@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:15:15",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "#.##..###",
+    "#........",
+    "#....#...",
+    "....#....",
+    "#........",
+    "...#....."
+  ],
+  "solved_layout": [
+    "#S##OG###",
+    "#VEIDEKKE",
+    "#ELDE#VON",
+    "SILO#PELS",
+    "#VELVILJE",
+    "HAR#YNDET"
+  ],
+  "answers": {
+    "across": {
+      "1": "OG",
+      "2": "VEIDEKKE",
+      "3": "ELDE",
+      "4": "VON",
+      "5": "SILO",
+      "6": "PELS",
+      "7": "VELVILJE",
+      "8": "HAR",
+      "9": "YNDET"
+    },
+    "down": {
+      "1": "SVEIVA",
+      "2": "ELLER",
+      "3": "IDOL",
+      "4": "ODE",
+      "5": "VY",
+      "6": "GE",
+      "7": "PIN",
+      "8": "KVELD",
+      "9": "KOLJE",
+      "10": "ENSET"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "samt",
+      "2": "betong",
+      "3": "livsaften",
+      "4": "forventning",
+      "5": "lagringsrom",
+      "6": "kåpe",
+      "7": "medlidenhet",
+      "8": "besitter",
+      "9": "hippet"
+    },
+    "down": {
+      "1": "dørvrideren",
+      "2": "alias",
+      "3": "gudebilde",
+      "4": "serenade",
+      "5": "kjangs",
+      "6": "Germanium",
+      "7": "Hemmelig kode",
+      "8": "skumring",
+      "9": "hvitfisk",
+      "10": "måpt"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "cross-verified",
+      "2": "cross-verified",
+      "3": "synonymordboka",
+      "4": "cross-verified",
+      "5": "model+db",
+      "6": "model+db",
+      "7": "triple-verified",
+      "8": "cross-verified",
+      "9": "cross-verified"
+    },
+    "down": {
+      "1": "cross-verified",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "synonymordboka",
+      "5": "cross-verified",
+      "6": "manual",
+      "7": "manual",
+      "8": "cross-verified",
+      "9": "model+db",
+      "10": "cross-verified"
+    }
+  }
+}

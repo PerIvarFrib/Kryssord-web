@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 00:26:29",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "###.##.##",
+    "#........",
+    "#........",
+    "...#.....",
+    "#........",
+    "......#.."
+  ],
+  "solved_layout": [
+    "###J##P##",
+    "#SNAKKING",
+    "#MANUALER",
+    "MAT#TRAVE",
+    "#KUTTEREN",
+    "PERMER#ND"
+  ],
+  "answers": {
+    "across": {
+      "1": "SNAKKING",
+      "2": "MANUALER",
+      "3": "MAT",
+      "4": "TRAVE",
+      "5": "KUTTEREN",
+      "6": "PERMER",
+      "7": "ND"
+    },
+    "down": {
+      "1": "SMAKE",
+      "2": "NATUR",
+      "3": "JAN",
+      "4": "TM",
+      "5": "KUTTE",
+      "6": "KARER",
+      "7": "PILAR",
+      "8": "NEVEN",
+      "9": "GREND"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "prating",
+      "2": "lærebøker",
+      "3": "kraftkost",
+      "4": "drive omkring",
+      "5": "seilbåten",
+      "6": "innpakninger",
+      "7": "Neodym"
+    },
+    "down": {
+      "1": "sanse",
+      "2": "funksjoner",
+      "3": "matros",
+      "4": "Tulium",
+      "5": "beklippe",
+      "6": "gentlemen",
+      "7": "obelisk",
+      "8": "håndflata",
+      "9": "distriktsområde"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "model+db",
+      "2": "triple-verified",
+      "3": "cross-verified",
+      "4": "triple-verified",
+      "5": "model+db",
+      "6": "model+db",
+      "7": "manual"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "synonymordboka",
+      "3": "synonymordboka",
+      "4": "manual",
+      "5": "cross-verified",
+      "6": "cross-verified",
+      "7": "cross-verified",
+      "8": "synonymet",
+      "9": "triple-verified"
+    }
+  }
+}

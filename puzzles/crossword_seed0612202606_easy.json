@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:03:58",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "####..##.",
+    ".........",
+    ".....#...",
+    "#...#....",
+    "#........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "####EN##T",
+    "EKSKLUDER",
+    "RAVET#ENE",
+    "#NAT#ULTE",
+    "#ADOPTERT",
+    "#LANDENE#"
+  ],
+  "answers": {
+    "across": {
+      "1": "EN",
+      "2": "EKSKLUDER",
+      "3": "RAVET",
+      "4": "ENE",
+      "5": "NAT",
+      "6": "ULTE",
+      "7": "ADOPTERT",
+      "8": "LANDENE"
+    },
+    "down": {
+      "1": "ER",
+      "2": "KANAL",
+      "3": "SVADA",
+      "4": "KETON",
+      "5": "ELT",
+      "6": "PD",
+      "7": "NU",
+      "8": "UTE",
+      "9": "DELEN",
+      "10": "ENTRE",
+      "11": "TREET"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "uno",
+      "2": "diskvalifiser",
+      "3": "virret",
+      "4": "gudsforlatt",
+      "5": "syntese",
+      "6": "illskrek",
+      "7": "legalisert",
+      "8": "koloniene"
+    },
+    "down": {
+      "1": "utgjør",
+      "2": "sambandslinje",
+      "3": "tullprat",
+      "4": "kjemisk stoff",
+      "5": "preparer",
+      "6": "Palladium",
+      "7": "Gresk bokstav",
+      "8": "endelikt",
+      "9": "komponenten",
+      "10": "kontribusjon",
+      "11": "vedkubben"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "synonymet",
+      "2": "triple-verified",
+      "3": "model+db",
+      "4": "synonymordboka",
+      "5": "synonymordboka",
+      "6": "model+db",
+      "7": "synonymordboka",
+      "8": "triple-verified"
+    },
+    "down": {
+      "1": "synonymordboka",
+      "2": "model+db",
+      "3": "model+db",
+      "4": "model+db",
+      "5": "synonymet",
+      "6": "manual",
+      "7": "manual",
+      "8": "synonymet",
+      "9": "cross-verified",
+      "10": "cross-verified",
+      "11": "cross-verified"
+    }
+  }
+}

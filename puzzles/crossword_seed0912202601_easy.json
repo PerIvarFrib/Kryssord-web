@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:17:42",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.#..###",
+    ".........",
+    "#....#...",
+    "#...#....",
+    "#........",
+    "#........"
+  ],
+  "solved_layout": [
+    "##F#GB###",
+    "FORFROSNE",
+    "#PALE#KAI",
+    "#PSI#HAKE",
+    "#TENDERER",
+    "#ARKIVENE"
+  ],
+  "answers": {
+    "across": {
+      "1": "GB",
+      "2": "FORFROSNE",
+      "3": "PALE",
+      "4": "KAI",
+      "5": "PSI",
+      "6": "HAKE",
+      "7": "TENDERER",
+      "8": "ARKIVENE"
+    },
+    "down": {
+      "1": "OPPTA",
+      "2": "FRASER",
+      "3": "FLINK",
+      "4": "GRE",
+      "5": "DI",
+      "6": "BO",
+      "7": "HEV",
+      "8": "SKARE",
+      "9": "NAKEN",
+      "10": "EIERE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Storbritannia",
+      "2": "iskalde",
+      "3": "kute",
+      "4": "ankringsplass",
+      "5": "Gresk bokstav",
+      "6": "kjeve",
+      "7": "peker mot",
+      "8": "brevsamlingene"
+    },
+    "down": {
+      "1": "besitte",
+      "2": "formuleringer",
+      "3": "evnerik",
+      "4": "kamme",
+      "5": "livberg",
+      "6": "fristed",
+      "7": "surdeig",
+      "8": "kategori",
+      "9": "avkledd",
+      "10": "proprietærer"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "model+db",
+      "3": "cross-verified",
+      "4": "cross-verified",
+      "5": "manual",
+      "6": "triple-verified",
+      "7": "model+db",
+      "8": "model+db"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "triple-verified",
+      "3": "triple-verified",
+      "4": "cross-verified",
+      "5": "cross-verified",
+      "6": "cross-verified",
+      "7": "synonymordboka",
+      "8": "synonymordboka",
+      "9": "cross-verified",
+      "10": "triple-verified"
+    }
+  }
+}

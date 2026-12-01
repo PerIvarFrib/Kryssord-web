@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 23:15:56",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "#.##..###",
+    "#........",
+    "#...#....",
+    ".....#...",
+    "#........",
+    "........#"
+  ],
+  "solved_layout": [
+    "#V##BA###",
+    "#INDERLIG",
+    "#ROR#KOLL",
+    "AVTAL#STA",
+    "#LIKEVERD",
+    "BESTEMTE#"
+  ],
+  "answers": {
+    "across": {
+      "1": "BA",
+      "2": "INDERLIG",
+      "3": "ROR",
+      "4": "KOLL",
+      "5": "AVTAL",
+      "6": "STA",
+      "7": "LIKEVERD",
+      "8": "BESTEMTE"
+    },
+    "down": {
+      "1": "VIRVLE",
+      "2": "NOTIS",
+      "3": "DRAKT",
+      "4": "BE",
+      "5": "LEE",
+      "6": "ARK",
+      "7": "VM",
+      "8": "LOSET",
+      "9": "ILTRE",
+      "10": "GLAD"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Barium",
+      "2": "konfidensiell",
+      "3": "styrestang",
+      "4": "alp",
+      "5": "bli enig",
+      "6": "egenvillig",
+      "7": "jevnbyrdighet",
+      "8": "påla"
+    },
+    "down": {
+      "1": "svirre",
+      "2": "memorandum",
+      "3": "ballkjole",
+      "4": "Beryllium",
+      "5": "formå",
+      "6": "bilag",
+      "7": "Verdensmesterskap",
+      "8": "forestått",
+      "9": "fortørnete",
+      "10": "frydefull"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "synonymet",
+      "4": "synonymordboka",
+      "5": "fallback-pair",
+      "6": "cross-verified",
+      "7": "model+db",
+      "8": "cross-verified"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "manual",
+      "5": "synonymordboka",
+      "6": "cross-verified",
+      "7": "manual",
+      "8": "cross-verified",
+      "9": "model+db",
+      "10": "cross-verified"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 01:33:49",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.#..###",
+    "#........",
+    "....#....",
+    "#....#...",
+    "#........",
+    "...#....#"
+  ],
+  "solved_layout": [
+    "##S#LE###",
+    "#UTFYLLER",
+    "BROR#TONE",
+    "#BRED#VEI",
+    "#ABDISERT",
+    "KNY#TORE#"
+  ],
+  "answers": {
+    "across": {
+      "1": "LE",
+      "2": "UTFYLLER",
+      "3": "BROR",
+      "4": "TONE",
+      "5": "BRED",
+      "6": "VEI",
+      "7": "ABDISERT",
+      "8": "KNY",
+      "9": "TORE"
+    },
+    "down": {
+      "1": "URBAN",
+      "2": "STORBY",
+      "3": "FRED",
+      "4": "LY",
+      "5": "DIT",
+      "6": "ELT",
+      "7": "SO",
+      "8": "LOVER",
+      "9": "ENERE",
+      "10": "REIT"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "skratte",
+      "2": "kompletterer",
+      "3": "tremenning",
+      "4": "distinksjon",
+      "5": "svært stor",
+      "6": "krøttersti",
+      "7": "avgått",
+      "8": "klynking",
+      "9": "vedde"
+    },
+    "down": {
+      "1": "monden",
+      "2": "metropol",
+      "3": "sinnsro",
+      "4": "fristed",
+      "5": "overalt",
+      "6": "preparer",
+      "7": "Solfège-tone",
+      "8": "bebuder",
+      "9": "bestemenn",
+      "10": "teig"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "cross-verified",
+      "2": "triple-verified",
+      "3": "triple-verified",
+      "4": "cross-verified",
+      "5": "model+db",
+      "6": "cross-verified",
+      "7": "model+db",
+      "8": "triple-verified",
+      "9": "cross-verified"
+    },
+    "down": {
+      "1": "cross-verified",
+      "2": "cross-verified",
+      "3": "cross-verified",
+      "4": "cross-verified",
+      "5": "synonymordboka",
+      "6": "synonymet",
+      "7": "manual",
+      "8": "triple-verified",
+      "9": "synonymordboka",
+      "10": "synonymordboka"
+    }
+  }
+}

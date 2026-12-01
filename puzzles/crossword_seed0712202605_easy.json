@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:09:22",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.###.##",
+    "#........",
+    "#........",
+    "....#....",
+    "#........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "##D###D##",
+    "#DIAGNOSE",
+    "#VERDENEN",
+    "VASE#VEIK",
+    "#SENTERNE",
+    "#KLARNET#"
+  ],
+  "answers": {
+    "across": {
+      "1": "DIAGNOSE",
+      "2": "VERDENEN",
+      "3": "VASE",
+      "4": "VEIK",
+      "5": "SENTERNE",
+      "6": "KLARNET"
+    },
+    "down": {
+      "1": "DVASK",
+      "2": "DIESEL",
+      "3": "ARENA",
+      "4": "GD",
+      "5": "TR",
+      "6": "NEVEN",
+      "7": "DONERE",
+      "8": "SEINT",
+      "9": "ENKE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "sykdomsbestemmelse",
+      "2": "genren",
+      "3": "slå ei plate",
+      "4": "maktesløs",
+      "5": "bykjernene",
+      "6": "avklart"
+    },
+    "down": {
+      "1": "døsen",
+      "2": "oljeprodukt",
+      "3": "sportshall",
+      "4": "Gadolinium",
+      "5": "Tyrkia",
+      "6": "håndflata",
+      "7": "overlevere",
+      "8": "saktegående",
+      "9": "enslig kvinne"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "synonymordboka",
+      "2": "model+db",
+      "3": "synonymet",
+      "4": "cross-verified",
+      "5": "cross-verified",
+      "6": "triple-verified"
+    },
+    "down": {
+      "1": "cross-verified",
+      "2": "model+db",
+      "3": "model+db",
+      "4": "manual",
+      "5": "manual",
+      "6": "synonymet",
+      "7": "triple-verified",
+      "8": "model+db",
+      "9": "model+db"
+    }
+  }
+}

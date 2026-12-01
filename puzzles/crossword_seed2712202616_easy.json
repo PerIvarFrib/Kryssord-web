@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 01:06:10",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "####..##.",
+    "#........",
+    "#...#....",
+    ".....#...",
+    "#........",
+    "...#....."
+  ],
+  "solved_layout": [
+    "####PD##G",
+    "#UFLAKSER",
+    "#KLE#KOKE",
+    "PLAST#LOT",
+    "#AUTOVERN",
+    "GRE#KYRNE"
+  ],
+  "answers": {
+    "across": {
+      "1": "PD",
+      "2": "UFLAKSER",
+      "3": "KLE",
+      "4": "KOKE",
+      "5": "PLAST",
+      "6": "LOT",
+      "7": "AUTOVERN",
+      "8": "GRE",
+      "9": "KYRNE"
+    },
+    "down": {
+      "1": "UKLAR",
+      "2": "FLAUE",
+      "3": "LEST",
+      "4": "PA",
+      "5": "TOK",
+      "6": "DKK",
+      "7": "VY",
+      "8": "SOLER",
+      "9": "EKORN",
+      "10": "GRETNE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Palladium",
+      "2": "fadeser",
+      "3": "dandere",
+      "4": "fritere",
+      "5": "bakelitt",
+      "6": "fritok",
+      "7": "rekkverk",
+      "8": "kamme",
+      "9": "storfea"
+    },
+    "down": {
+      "1": "upresis",
+      "2": "krympe",
+      "3": "studert",
+      "4": "Protaktinium",
+      "5": "tilegna",
+      "6": "Dansk krone",
+      "7": "kjangs",
+      "8": "stjernetåker",
+      "9": "murmeldyr",
+      "10": "vrangvillige"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "cross-verified",
+      "4": "cross-verified",
+      "5": "cross-verified",
+      "6": "synonymordboka",
+      "7": "fallback-pair",
+      "8": "cross-verified",
+      "9": "triple-verified"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "synonymordboka",
+      "3": "triple-verified",
+      "4": "manual",
+      "5": "synonymordboka",
+      "6": "manual",
+      "7": "cross-verified",
+      "8": "synonymet",
+      "9": "model+db",
+      "10": "model+db"
+    }
+  }
+}

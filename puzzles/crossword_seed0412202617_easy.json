@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 21:54:22",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.#..###",
+    "#........",
+    "#...#....",
+    ".....#...",
+    "#........",
+    "........#"
+  ],
+  "solved_layout": [
+    "##S#TL###",
+    "#OPPHEVDE",
+    "#VIL#VRED",
+    "MARIA#APE",
+    "#LEKSIKON",
+    "NETTPRAT#"
+  ],
+  "answers": {
+    "across": {
+      "1": "TL",
+      "2": "OPPHEVDE",
+      "3": "VIL",
+      "4": "VRED",
+      "5": "MARIA",
+      "6": "APE",
+      "7": "LEKSIKON",
+      "8": "NETTPRAT"
+    },
+    "down": {
+      "1": "OVALE",
+      "2": "SPIRET",
+      "3": "PLIKT",
+      "4": "TH",
+      "5": "ASP",
+      "6": "LEV",
+      "7": "IR",
+      "8": "VRAKA",
+      "9": "DEPOT",
+      "10": "EDEN"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Tallium",
+      "2": "suspenderte",
+      "3": "vedtar",
+      "4": "ergelig",
+      "5": "helgennavn",
+      "6": "herme",
+      "7": "bruksanvisning",
+      "8": "chat"
+    },
+    "down": {
+      "1": "ellipseformete",
+      "2": "frødd",
+      "3": "skyldighet",
+      "4": "Thailand",
+      "5": "tresort",
+      "6": "livnær deg",
+      "7": "Iridium",
+      "8": "tilbakevist",
+      "9": "resurs",
+      "10": "nirvanaen"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "cross-verified",
+      "4": "cross-verified",
+      "5": "model+db",
+      "6": "cross-verified",
+      "7": "cross-verified",
+      "8": "synonymordboka"
+    },
+    "down": {
+      "1": "model+db",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "manual",
+      "5": "fallback-pair",
+      "6": "model+db",
+      "7": "manual",
+      "8": "triple-verified",
+      "9": "cross-verified",
+      "10": "cross-verified"
+    }
+  }
+}

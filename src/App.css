@@ -8,14 +8,23 @@
     --progress-color: #F28C28;
     --error-color: #b91c1c;
     --warning-color: #b45309;
-    --background: #f3f4f6;
-    --background-cyan: #e6f6f9;
+    --background: #f8f3ea; /* warm snow-cream */
+    --background-cyan: #e6f2e8; /* soft mint */
+    --page-bg: #1f5a3d; /* pine green page */
+    --page-bg-deep: #143f2b;
+    --grid-backdrop: #0f3524; /* deep spruce behind the grid, so the white hat band shows */
+    --gold: #f2c14e;
+    --on-page: #fdf6e3; /* text placed directly on the green page */
+    --on-page-muted: rgba(253, 246, 227, 0.72);
     --background-red: #fef2f2;
     --surface: #ffffff;
-    --border: #d1d5db;
+    --border: #d9c9a3; /* warm sand */
+    --cream: #fbf1d9;
+    --cream-line: #ecdcbc;
+    --pine-text: #1f4a33;
     --text-primary: #111827;
-    --text-secondary: #4b5563;
-    --text-muted: #9ca3af;
+    --text-secondary: #6b5a47;
+    --text-muted: #a39478;
     --shadow: 0 1px 2px 0 rgb(15 23 42 / 0.08);
     --shadow-lg: 0 10px 25px -8px rgb(15 23 42 / 0.18);
     --cell-size: 57px;
@@ -30,9 +39,36 @@
 
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    background-color: var(--background);
+    background-color: var(--page-bg);
+    background-image: linear-gradient(180deg, var(--page-bg) 0%, var(--page-bg-deep) 100%);
+    background-attachment: fixed;
     color: var(--text-primary);
     line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Gentle falling snow: two soft layers of dots drifting at different speeds (no extra DOM).
+   z-index -1 keeps it behind all content, above the page background. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        radial-gradient(circle, rgba(255, 255, 255, 0.7) 1.5px, transparent 2.5px),
+        radial-gradient(circle, rgba(255, 255, 255, 0.4) 1px, transparent 2px);
+    background-size: 210px 210px, 120px 120px;
+    background-position: 0 0, 60px 40px;
+    animation: snowFall 28s linear infinite;
+}
+
+@keyframes snowFall {
+    to { background-position: 40px 210px, 20px 120px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before { animation: none; }
 }
 
 .container {
@@ -48,18 +84,18 @@ body {
     gap: 12px;
     margin-bottom: 24px;
     padding-bottom: 16px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px solid rgba(253, 246, 227, 0.2);
 }
 
 .header h1 {
     font-size: 1.75rem;
     font-weight: 700;
-    color: var(--secondary-color);
+    color: var(--on-page);
 }
 
 .subtitle {
     font-size: 0.95rem;
-    color: var(--text-secondary);
+    color: var(--on-page-muted);
 }
 
 .puzzle-selector {
@@ -71,15 +107,15 @@ body {
 
 .puzzle-selector label {
     font-weight: 500;
-    color: var(--text-primary);
+    color: var(--on-page);
 }
 
 .puzzle-selector select {
     padding: 6px 10px;
     border: 1px solid var(--border);
-    border-radius: 4px;
+    border-radius: 8px;
     font-size: 0.95rem;
-    background: var(--surface);
+    background: var(--cream);
     color: var(--text-primary);
     min-width: 220px;
 }
@@ -92,7 +128,7 @@ body {
 /* Button styles (global baseline) */
 button {
     padding: 8px 16px;
-    border-radius: 4px;
+    border-radius: 8px;
     font-size: 0.9rem;
     font-weight: 500;
     cursor: pointer;
@@ -108,8 +144,8 @@ button:hover:not(:disabled) {
 }
 
 button:disabled {
-    background: #e5e7eb;
-    border-color: #e5e7eb;
+    background: #e9dfc8;
+    border-color: #e9dfc8;
     color: var(--text-muted);
     cursor: not-allowed;
 }
@@ -142,9 +178,7 @@ button.warning {
 
 .puzzle-info {
     margin-bottom: 20px;
-    padding: 12px 16px;
-    background: var(--background);
-    border-radius: 4px;
+    padding: 12px 0;
 }
 
 .puzzle-info-bar {
@@ -153,8 +187,7 @@ button.warning {
     height: 10px;
     border-radius: 999px;
     overflow: hidden;
-    background: #f9fafb;
-    border: 1px solid #e5e7eb;
+    background: rgba(253, 246, 227, 0.15);
     margin-bottom: 8px;
     display: flex;
 }
@@ -176,7 +209,7 @@ button.warning {
 .puzzle-meta {
     display: flex;
     align-items: center;
-    color: var(--text-secondary);
+    color: var(--on-page-muted);
     font-weight: 500;
     font-size: 0.9rem;
 }
@@ -213,8 +246,38 @@ button.warning {
     flex-direction: column;
     align-items: center;
     padding: 16px;
-    background: var(--background);
-    border-radius: 6px;
+    background: transparent;
+}
+
+/* ── Advent: Rudolf peeking up from behind the grid ─────────────────────── */
+.rudolf {
+    position: absolute; /* left/bottom are set inline by CrosswordGrid */
+    z-index: 2; /* above the grid so the paws rest on its top edge */
+    width: calc(var(--cell-size) * 2); /* exactly two cells wide (also for the kids' cushion) */
+    pointer-events: none;
+    transform-origin: 50% 100%;
+    animation: rudolfPeek 0.6s ease-out both;
+}
+
+.rudolf svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible; /* paws extend slightly below the head onto the grid */
+}
+
+.crossword-grid-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes rudolfPeek {
+    from { transform: scale(0.6); opacity: 0; }
+    to   { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rudolf { animation: none; }
 }
 
 .crossword-grid {
@@ -238,6 +301,7 @@ button.warning {
 /* Groups the overflow-row + grid-inner so they stay left-aligned together
    while the whole block is centred within the wrapper. */
 .crossword-grid-content {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -325,7 +389,7 @@ button.warning {
 }
 
 .cell.block {
-    background: #000000;
+    background: #6f9a7e; /* mild evergreen */
     cursor: default;
 }
 
@@ -333,7 +397,7 @@ button.warning {
 
 /* A # cell that carries in-grid clue text instead of being a solid black square */
 .cell.block.clue-cell {
-    background: #e8e8e8;
+    background: #f7c1ba; /* soft berry red */
     cursor: pointer;
     display: flex;
     flex-direction: column;
@@ -346,7 +410,7 @@ button.warning {
 }
 
 .cell.block.clue-cell:hover {
-    background: #d0d0d0;
+    background: #f2a79e;
 }
 
 /* One text+arrow slot (fills the full cell for single-clue cells,
@@ -410,13 +474,13 @@ button.warning {
 }
 
 .cell.empty {
-    background: #ffffff;
+    background: #fffaf0; /* snow */
     color: var(--text-primary);
 }
 
 /* When cell has content we keep it white, but can adjust typography if needed */
 .cell.empty.filled {
-    background: #ffffff;
+    background: #fffaf0;
     color: var(--text-primary);
 }
 
@@ -445,12 +509,12 @@ button.warning {
 }
 
 .cell.selected {
-    background: #fff3b0 !important;
+    background: #ffd54f !important; /* gold */
     box-shadow: inset 0 0 0 2px var(--primary-color);
 }
 
 .cell.highlighted {
-    background: #fef9c3 !important;
+    background: #cfe8c6 !important; /* pale mint */
 }
 
 /*. Correct / incorrect / revealed states keep a subtle indication */
@@ -571,7 +635,7 @@ button.warning {
 .completion-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(15, 23, 42, 0.55);
+    background: rgba(10, 40, 26, 0.65);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -579,18 +643,19 @@ button.warning {
 }
 
 .completion-dialog {
-    background: var(--surface);
-    border-radius: 8px;
+    background: #fff8ec;
+    border-radius: 12px;
     padding: 20px 20px 16px;
     max-width: 700px;
     width: 100%;
     max-height: 90vh;
     overflow-y: auto;
-    box-shadow: var(--shadow-lg);
-    border: 1px solid var(--border);
+    box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.5);
+    border: 2px solid var(--gold);
 }
 
 .completion-header h2 {
+    color: var(--pine-text);
     font-size: 1.4rem;
     margin-bottom: 4px;
 }
@@ -660,6 +725,7 @@ button.warning {
     padding: 7px 10px;
     border-radius: 4px;
     border: 1px solid var(--border);
+    background: #fffdf8;
     font-size: 0.9rem;
 }
 
@@ -682,6 +748,7 @@ button.warning {
 }
 
 .highscore-section h3 {
+    color: var(--pine-text);
     font-size: 1rem;
     margin-bottom: 6px;
 }
@@ -704,7 +771,7 @@ button.warning {
     row-gap: 2px;
     font-size: 0.85rem;
     padding: 4px 0;
-    border-bottom: 1px solid #f3f4f6;
+    border-bottom: 1px solid var(--cream-line);
 }
 
 .highscore-item:last-child {
@@ -712,6 +779,7 @@ button.warning {
 }
 
 .highscore-rank {
+    color: var(--primary-color);
     font-weight: 600;
 }
 
@@ -720,6 +788,8 @@ button.warning {
 }
 
 .highscore-score {
+    color: var(--pine-text);
+    font-weight: 600;
     justify-self: flex-end;
 }
 
@@ -735,9 +805,7 @@ button.warning {
 }
 
 .controls {
-    background: var(--background);
-    border-radius: 4px;
-    padding: 10px 12px;
+    padding: 10px 0;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -746,9 +814,10 @@ button.warning {
 
 /* Tonet bakgrunn + outline-knapper i kontrollpanelet */
 .controls button {
-    background: var(--background-cyan);
-    color: var(--text-primary);
-    border: 1px solid var(--border);
+    background: var(--cream);
+    color: var(--pine-text);
+    border: 1px solid transparent;
+    border-radius: 8px;
     padding: 9px 20px;
     font-weight: 700;
     font-size: 1rem;
@@ -762,16 +831,16 @@ button.warning {
 }
 
 .controls button:hover:not(:disabled) {
-    background: var(--background-cyan);
+    background: var(--gold);
     /* border-color: var(--primary-color); */
-    color: var(--primary-color);
-    border: 1px solid var(--border);
+    color: var(--pine-text);
+    border: 1px solid transparent;
 }
 
 .controls button:disabled {
     background: transparent;
-    color: var(--text-muted);
-    border-color: #e5e7eb;
+    color: rgba(253, 246, 227, 0.45);
+    border-color: rgba(253, 246, 227, 0.25);
     box-shadow: none;
     cursor: not-allowed;
 }
@@ -833,24 +902,25 @@ button.warning {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 4px;
+    background: var(--cream);
+    color: var(--pine-text);
+    border: 1px solid transparent;
+    border-radius: 8px;
     cursor: pointer;
     transition: background 0.15s ease, border-color 0.15s ease;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
 .zoom-btn:hover:not(:disabled) {
-    background: #f9fafb;
-    border-color: var(--primary-color);
-    color: var(--primary-color);
+    background: var(--gold);
+    border-color: transparent;
+    color: var(--pine-text);
 }
 
 .zoom-btn:disabled {
     background: transparent;
-    color: var(--text-muted);
-    border-color: #e5e7eb;
+    color: rgba(253, 246, 227, 0.45);
+    border-color: rgba(253, 246, 227, 0.25);
     box-shadow: none;
     cursor: not-allowed;
 }
@@ -954,8 +1024,6 @@ button.warning {
 /* Current clue display (between grid and keyboard) */
 .current-clue-display {
     padding: 8px 12px;
-    background: var(--background);
-    border-radius: 4px;
     font-size: 0.95rem;
     font-weight: 700;
     min-height: 2.5rem;
@@ -966,7 +1034,7 @@ button.warning {
 }
 
 .current-clue-display__text {
-    color: var(--text-primary);
+    color: var(--on-page);
     font-size: 1.33rem;
 }
 
@@ -991,7 +1059,7 @@ button.warning {
     width: auto !important;
     min-width: 0;
     height: 44px;
-    background: #e8e8e8;
+    background: #f6edd9;
     color: #111111;
     border: none;
     border-radius: 4px;
@@ -1007,11 +1075,11 @@ button.warning {
 }
 
 .mobile-keyboard__row .keyboard-key:hover {
-    background: #d0d0d0;
+    background: #ead9b4;
 }
 
 .mobile-keyboard__row .keyboard-key:active {
-    background: #b8b8b8;
+    background: #d9c28f;
 }
 
 .mobile-keyboard__row .keyboard-key--action {
@@ -1036,13 +1104,13 @@ button.warning {
     text-align: center;
     margin-top: 40px;
     padding-top: 16px;
-    border-top: 1px solid var(--border);
-    color: var(--text-muted);
+    border-top: 1px solid rgba(253, 246, 227, 0.25);
+    color: var(--on-page-muted);
     font-size: 0.8rem;
 }
 
 .footer a {
-    color: var(--primary-color);
+    color: var(--gold);
     text-decoration: none;
 }
 

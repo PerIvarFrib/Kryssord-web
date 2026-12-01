@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 01:09:33",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "###..###.",
+    "#........",
+    "#...#....",
+    "...#.....",
+    "#........",
+    "#........"
+  ],
+  "solved_layout": [
+    "###BI###F",
+    "#SHANGHAI",
+    "#KYR#LINN",
+    "SYT#LANGE",
+    "#STRENDER",
+    "#SANGERNE"
+  ],
+  "answers": {
+    "across": {
+      "1": "BI",
+      "2": "SHANGHAI",
+      "3": "KYR",
+      "4": "LINN",
+      "5": "SYT",
+      "6": "LANGE",
+      "7": "STRENDER",
+      "8": "SANGERNE"
+    },
+    "down": {
+      "1": "SKYSS",
+      "2": "HYTTA",
+      "3": "BAR",
+      "4": "RN",
+      "5": "IN",
+      "6": "LEG",
+      "7": "GLANE",
+      "8": "HINDR",
+      "9": "ANGEN",
+      "10": "FINERE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Bismut",
+      "2": "asiatisk storby",
+      "3": "kviger",
+      "4": "fleksibel",
+      "5": "klynking",
+      "6": "hyse",
+      "7": "kystområder",
+      "8": "solistene"
+    },
+    "down": {
+      "1": "kjøring",
+      "2": "eneboligen",
+      "3": "ødet",
+      "4": "Radon",
+      "5": "India",
+      "6": "jeu",
+      "7": "gløtte",
+      "8": "forpurr",
+      "9": "duften",
+      "10": "ridderligere"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "model+db",
+      "3": "triple-verified",
+      "4": "cross-verified",
+      "5": "triple-verified",
+      "6": "synonymet",
+      "7": "model+db",
+      "8": "triple-verified"
+    },
+    "down": {
+      "1": "synonymordboka",
+      "2": "triple-verified",
+      "3": "synonymet",
+      "4": "manual",
+      "5": "manual",
+      "6": "synonymordboka",
+      "7": "triple-verified",
+      "8": "model+db",
+      "9": "cross-verified",
+      "10": "model+db"
+    }
+  }
+}

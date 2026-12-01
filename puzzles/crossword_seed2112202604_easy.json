@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 00:14:27",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.#..#.#",
+    "#........",
+    ".....#...",
+    "#...#....",
+    "#........",
+    "...#....#"
+  ],
+  "solved_layout": [
+    "##S#AC#K#",
+    "#KONKLAVE",
+    "FASIT#LIT",
+    "#PIL#DELE",
+    "#PASJONER",
+    "VEL#AMEN#"
+  ],
+  "answers": {
+    "across": {
+      "1": "AC",
+      "2": "KONKLAVE",
+      "3": "FASIT",
+      "4": "LIT",
+      "5": "PIL",
+      "6": "DELE",
+      "7": "PASJONER",
+      "8": "VEL",
+      "9": "AMEN"
+    },
+    "down": {
+      "1": "KAPPE",
+      "2": "SOSIAL",
+      "3": "NILS",
+      "4": "AKT",
+      "5": "JA",
+      "6": "CL",
+      "7": "DOM",
+      "8": "ALENE",
+      "9": "KVILEN",
+      "10": "ETER"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Aktinium",
+      "2": "konsil",
+      "3": "respons",
+      "4": "forventning",
+      "5": "bolt",
+      "6": "separere",
+      "7": "sanseligheter",
+      "8": "lettelse",
+      "9": "bibelord"
+    },
+    "down": {
+      "1": "tjenestedrakt",
+      "2": "konvivial",
+      "3": "holbergnavn",
+      "4": "litografi",
+      "5": "motstykke",
+      "6": "Klor",
+      "7": "avstraffelse",
+      "8": "adskilt",
+      "9": "avkoblinga",
+      "10": "oksygen"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "cross-verified",
+      "3": "triple-verified",
+      "4": "cross-verified",
+      "5": "synonymordboka",
+      "6": "cross-verified",
+      "7": "triple-verified",
+      "8": "synonymordboka",
+      "9": "model+db"
+    },
+    "down": {
+      "1": "cross-verified",
+      "2": "synonymordboka",
+      "3": "model+db",
+      "4": "cross-verified",
+      "5": "synonymet",
+      "6": "manual",
+      "7": "synonymet",
+      "8": "cross-verified",
+      "9": "synonymordboka",
+      "10": "cross-verified"
+    }
+  }
+}

@@ -8,7 +8,7 @@ export function Footer() {
           target="_blank"
           rel="noreferrer"
         >
-          Per Ivar Friborg
+          Per Ivar Einejord Friborg
         </a>
       </p>
     </footer>

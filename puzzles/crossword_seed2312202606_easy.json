@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-02 00:24:09",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "#####.#.#",
+    "#........",
+    "#........",
+    ".....#...",
+    "#........",
+    "..#......"
+  ],
+  "solved_layout": [
+    "#####H#H#",
+    "#LABRADOR",
+    "#ALLEREDE",
+    "ENKEN#BED",
+    "#DEISMENE",
+    "HE#KANTET"
+  ],
+  "answers": {
+    "across": {
+      "1": "LABRADOR",
+      "2": "ALLEREDE",
+      "3": "ENKEN",
+      "4": "BED",
+      "5": "DEISMENE",
+      "6": "HE",
+      "7": "KANTET"
+    },
+    "down": {
+      "1": "LANDE",
+      "2": "ALKE",
+      "3": "BLEIK",
+      "4": "RENSA",
+      "5": "HAR",
+      "6": "MN",
+      "7": "DEBET",
+      "8": "HODENE",
+      "9": "REDET"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "familiehund",
+      "2": "kun",
+      "3": "alenemoren",
+      "4": "overraske",
+      "5": "verdensanskuelsene",
+      "6": "Helium",
+      "7": "linninga"
+    },
+    "down": {
+      "1": "havne",
+      "2": "havfugl",
+      "3": "fargeløs",
+      "4": "spylt",
+      "5": "besitter",
+      "6": "Mangan",
+      "7": "tilgodehavende",
+      "8": "hjernene",
+      "9": "fugleboligen"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "model+db",
+      "2": "cross-verified",
+      "3": "model+db",
+      "4": "synonymordboka",
+      "5": "model+db",
+      "6": "manual",
+      "7": "cross-verified"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "model+db",
+      "3": "triple-verified",
+      "4": "model+db",
+      "5": "cross-verified",
+      "6": "manual",
+      "7": "cross-verified",
+      "8": "cross-verified",
+      "9": "model+db"
+    }
+  }
+}

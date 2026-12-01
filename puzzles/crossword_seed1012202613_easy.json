@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 22:30:23",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "##.#..#.#",
+    ".........",
+    "#....#...",
+    "#...#....",
+    "#........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "##E#SR#S#",
+    "LIKEVEKTA",
+    "#SKLI#RAK",
+    "#BOD#PINT",
+    "#RESTANSE",
+    "#ETTERSE#"
+  ],
+  "answers": {
+    "across": {
+      "1": "SR",
+      "2": "LIKEVEKTA",
+      "3": "SKLI",
+      "4": "RAK",
+      "5": "BOD",
+      "6": "PINT",
+      "7": "RESTANSE",
+      "8": "ETTERSE"
+    },
+    "down": {
+      "1": "ISBRE",
+      "2": "EKKOET",
+      "3": "ELDST",
+      "4": "SVI",
+      "5": "TE",
+      "6": "RE",
+      "7": "PAR",
+      "8": "KRINS",
+      "9": "STANSE",
+      "10": "AKTE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Strontium",
+      "2": "korrelasjonen",
+      "3": "skrense",
+      "4": "påstridig",
+      "5": "sjappe",
+      "6": "trakassert",
+      "7": "restbeløp",
+      "8": "forvisse seg om"
+    },
+    "down": {
+      "1": "innlandsis",
+      "2": "etterklangen",
+      "3": "først",
+      "4": "forbrenne",
+      "5": "utstille",
+      "6": "Solfège-tone",
+      "7": "gifte",
+      "8": "periferi",
+      "9": "blokkere",
+      "10": "formane"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "triple-verified",
+      "3": "triple-verified",
+      "4": "synonymordboka",
+      "5": "cross-verified",
+      "6": "synonymet",
+      "7": "model+db",
+      "8": "triple-verified"
+    },
+    "down": {
+      "1": "model+db",
+      "2": "triple-verified",
+      "3": "cross-verified",
+      "4": "synonymet",
+      "5": "synonymordboka",
+      "6": "manual",
+      "7": "cross-verified",
+      "8": "synonymordboka",
+      "9": "triple-verified",
+      "10": "model+db"
+    }
+  }
+}

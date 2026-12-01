@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Crossword Grid",
+    "type": "grid_only",
+    "generated_by": "Kryssord Generator (word2clue_pipeline)",
+    "generation_date": "2026-12-01 23:29:13",
+    "model_used": "norbert-multipos-word2clue",
+    "pairs_db_path": "data\\pairs\\word2clue_pairs_db.pkl",
+    "difficulty": "easy"
+  },
+  "layout": [
+    "###..#.#.",
+    "#........",
+    "#...#....",
+    "...#.....",
+    "#........",
+    "#.......#"
+  ],
+  "solved_layout": [
+    "###DL#V#V",
+    "#INVITERE",
+    "#SED#IRER",
+    "ULV#ULVIK",
+    "#ANINGENE",
+    "#MEDGITT#"
+  ],
+  "answers": {
+    "across": {
+      "1": "DL",
+      "2": "INVITERE",
+      "3": "SED",
+      "4": "IRER",
+      "5": "ULV",
+      "6": "ULVIK",
+      "7": "ANINGENE",
+      "8": "MEDGITT"
+    },
+    "down": {
+      "1": "ISLAM",
+      "2": "NEVNE",
+      "3": "DVD",
+      "4": "ID",
+      "5": "LI",
+      "6": "UNG",
+      "7": "TILGI",
+      "8": "VERVET",
+      "9": "REINT",
+      "10": "VERKE"
+    }
+  },
+  "clues": {
+    "across": {
+      "1": "Desiliter",
+      "2": "oppfordre",
+      "3": "kutyme",
+      "4": "sinner",
+      "5": "gråbein",
+      "6": "sted i hardanger",
+      "7": "forutanelsene",
+      "8": "vedgått"
+    },
+    "down": {
+      "1": "trosretning",
+      "2": "formulere",
+      "3": "Filmplate",
+      "4": "Identifikasjon",
+      "5": "Litium",
+      "6": "daggammel",
+      "7": "avløse",
+      "8": "befatninga",
+      "9": "uskyldsrent",
+      "10": "ømhet"
+    }
+  },
+  "clue_sources": {
+    "across": {
+      "1": "manual",
+      "2": "model+db",
+      "3": "synonymordboka",
+      "4": "synonymordboka",
+      "5": "cross-verified",
+      "6": "model+db",
+      "7": "synonymordboka",
+      "8": "model+db"
+    },
+    "down": {
+      "1": "triple-verified",
+      "2": "triple-verified",
+      "3": "manual",
+      "4": "manual",
+      "5": "manual",
+      "6": "model+db",
+      "7": "model+db",
+      "8": "synonymet",
+      "9": "model+db",
+      "10": "synonymordboka"
+    }
+  }
+}
